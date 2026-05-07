@@ -1,0 +1,4 @@
+PySide6>=6.6.0
+pywin32>=306
+loguru>=0.7.2
+psutil>=5.9.6
